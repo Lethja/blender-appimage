@@ -50,7 +50,7 @@ jobs:
 
       - name: Extract AppImages
         run: |
-          for file in AppImages/*.zip; do unzip "$file" -d AppImages done
+          for file in AppImages/*.zip; do unzip "$file" -d AppImages; done
 
       - name: Create Draft Release
         env:
