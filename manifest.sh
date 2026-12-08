@@ -31,8 +31,8 @@ https://download.blender.org/release/Blender4.5/blender-4.5.17-linux-x64.tar.xz"
 manifest[8]="https://download.blender.org/release/Blender5.2/blender-5.2.5.sha256 \
 https://download.blender.org/release/Blender5.2/blender-5.2.5-linux-x64.tar.xz"
 
-manifest[9]="https://download.blender.org/release/Blender5.3/blender-5.3.0.sha256 \
-https://download.blender.org/release/Blender5.3/blender-5.3.0-linux-x64.tar.xz"
+manifest[9]="https://download.blender.org/release/Blender5.3/blender-5.3.1.sha256 \
+https://download.blender.org/release/Blender5.3/blender-5.3.1-linux-x64.tar.xz"
 
 print_options_dialog() {
 	local choices text dialog_options=()
