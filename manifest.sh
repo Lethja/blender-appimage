@@ -25,11 +25,11 @@ https://download.blender.org/release/Blender3.6/blender-3.6.23-linux-x64.tar.xz"
 manifest[6]="https://download.blender.org/release/Blender4.2/blender-4.2.23.sha256 \
 https://download.blender.org/release/Blender4.2/blender-4.2.23-linux-x64.tar.xz"
 
-manifest[7]="https://download.blender.org/release/Blender4.5/blender-4.5.17.sha256 \
-https://download.blender.org/release/Blender4.5/blender-4.5.17-linux-x64.tar.xz"
+manifest[7]="https://download.blender.org/release/Blender4.5/blender-4.5.18.sha256 \
+https://download.blender.org/release/Blender4.5/blender-4.5.18-linux-x64.tar.xz"
 
-manifest[8]="https://download.blender.org/release/Blender5.2/blender-5.2.5.sha256 \
-https://download.blender.org/release/Blender5.2/blender-5.2.5-linux-x64.tar.xz"
+manifest[8]="https://download.blender.org/release/Blender5.2/blender-5.2.6.sha256 \
+https://download.blender.org/release/Blender5.2/blender-5.2.6-linux-x64.tar.xz"
 
 manifest[9]="https://download.blender.org/release/Blender5.3/blender-5.3.1.sha256 \
 https://download.blender.org/release/Blender5.3/blender-5.3.1-linux-x64.tar.xz"
